@@ -1,0 +1,46 @@
+<svg width="900" height="325" viewBox="0 0 900 325" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="325" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.4"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="898" height="323" rx="14" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="2" y="2" width="896" height="321" rx="13" fill="url(#grid)"/>
+  <path d="M2 15C2 7.8203 7.8203 2 15 2H885C892.18 2 898 7.8203 898 15V38H2V15Z" fill="#0F172A"/>
+  <line x1="2" y1="38" x2="898" y2="38" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="24" cy="20" r="5.5" fill="#EF4444"/>
+  <circle cx="44" cy="20" r="5.5" fill="#F59E0B"/>
+  <circle cx="64" cy="20" r="5.5" fill="#22C55E"/>
+  <text x="450" y="24" text-anchor="middle" fill="#94A3B8" font-size="12" class="mono">04 // PROJECTS — ls ~/projects -R</text>
+
+  <text x="28" y="68" fill="#22C55E" font-size="13.5" font-weight="700" class="mono">andy@infra</text>
+  <text x="110" y="68" fill="#64748B" font-size="13.5" class="mono">:~$</text>
+  <text x="142" y="68" fill="#E2E8F0" font-size="13.5" class="mono">ls ~/personal-projects</text>
+
+  <text x="28" y="100" fill="#38BDF8" font-size="13" font-weight="700" class="mono">~/Konoha</text>
+  <text x="240" y="100" fill="#CBD5E1" font-size="12.5" class="mono">Agentic AI Orchestrator for Antigravity, Claude, Codex, Cursor &amp; Pi</text>
+
+  <text x="28" y="128" fill="#38BDF8" font-size="13" font-weight="700" class="mono">~/PHP-Patch-Collection</text>
+  <text x="240" y="128" fill="#CBD5E1" font-size="12.5" class="mono">CVE mitigations &amp; SAPI hardening for legacy PHP 5.5 - 8.1 EOL</text>
+
+  <text x="28" y="156" fill="#38BDF8" font-size="13" font-weight="700" class="mono">~/go-telegram-voip</text>
+  <text x="240" y="156" fill="#CBD5E1" font-size="12.5" class="mono">Go Telegram VoIP service for infrastructure integration</text>
+
+  <text x="28" y="184" fill="#38BDF8" font-size="13" font-weight="700" class="mono">~/AI-CV-Optimizer</text>
+  <text x="240" y="184" fill="#CBD5E1" font-size="12.5" class="mono">Svelte AI-powered CV optimization web application</text>
+
+  <text x="28" y="212" fill="#38BDF8" font-size="13" font-weight="700" class="mono">~/K6-AI · Smart-RT</text>
+  <text x="240" y="212" fill="#CBD5E1" font-size="12.5" class="mono">k6 AI load testing &amp; Next.js/FastAPI community platform</text>
+
+  <line x1="28" y1="234" x2="872" y2="234" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="28" y="260" fill="#22C55E" font-size="13" font-weight="700" class="mono">$ ls ~/project-experience (39+ enterprise platforms)</text>
+  <text x="28" y="284" fill="#94A3B8" font-size="12" class="mono">Modena Indonesia · Belanjaku · Urbanicon · Fossil · ASICS · OPPO Indonesia</text>
+  <text x="28" y="304" fill="#94A3B8" font-size="12" class="mono">Datascrip · Bio Farma · Mitra10 · Kartika Sari · Forcast · Gemperles</text>
+</svg>
