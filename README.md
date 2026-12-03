@@ -60,10 +60,9 @@
 
 <br/><br/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=andycungkrinx91&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andycungkrinx91&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
+<img src="./assets/telemetry.svg" alt="06 // GITHUB TELEMETRY" width="100%" />
 
-<br/>
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=andycungkrinx91&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=22C55E&currStreakLabel=38BDF8" alt="GitHub Streak" />
 
