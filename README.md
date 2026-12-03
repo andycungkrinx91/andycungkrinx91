@@ -1,65 +1,112 @@
 <div align="center">
 
-# Andy Setiyawan (`andycungkrinx91`)
+```text
+andy@infra:~$ whoami
+> 01. Andy Setiyawan (andycungkrinx91)
+> 02. DevOps / SRE / CloudOps Engineer / Sysadmin · Agentic AI Builder
+> 03. 8+ years in production-grade multi-cloud infrastructure
+> 04. IaC · CI/CD Automation · SRE · DevSecOps · Agentic AI
+```
 
-**CloudOps Engineer · DevOps Engineer · SRE · Sysadmin · Network Engineer · Security Analyst · Agentic AI Builder**
-
-📍 Bandung, West Java, Indonesia · 🟢 Open to opportunities
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-andy-setiyawan.vercel.app/)
-[![X / Twitter](https://img.shields.io/badge/@AndyCungkrinx-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AndyCungkrinx)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andy.silva270114@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=andycungkrinx91&style=for-the-badge&color=0ea5e9)
+[![Portfolio](https://img.shields.io/badge/portofolio.andy91.com-0D1117?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://portofolio.andy91.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/andy-setiyawan-452396170)
+[![X / Twitter](https://img.shields.io/badge/@AndyCungkrinx-0D1117?style=for-the-badge&logo=x&logoColor=38BDF8)](https://x.com/AndyCungkrinx)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:andy.silva270114@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=andycungkrinx91&style=for-the-badge&color=0ea5e9&label=VIEWS)
 
 </div>
 
 ---
 
-### About
+### `01 // ABOUT` — `$ cat summary.txt`
 
-I build reliable infrastructure, automation tooling, and **Agentic AI** systems. My work spans cloud operations, site reliability, network engineering, security analysis, and high-performance backend utilities in **Go**, **JavaScript**, **Python**, and **Shell**.
+> **STATUS:** `ONLINE // PROD` · **LOCATION:** West Java, Indonesia · **AVAILABILITY:** Open to opportunities
 
-- 🤖 Currently focused on **building Agentic AI** workflows & multi-agent systems
-- 🛠️ Maintaining **[konoha](https://github.com/andycungkrinx91/konoha)** — multi-agent orchestration & developer tooling
-- ⚙️ Interested in **CloudOps**, **SRE**, **Linux internals**, **Git/network infrastructure**, and **Agentic AI**
-- 🌐 Website: [portfolio-andy-setiyawan.vercel.app](https://portfolio-andy-setiyawan.vercel.app/)
+DevOps, SRE, and CloudOps Engineer with **8+ years** of production multi-cloud experience. Creator of **[Konoha](https://github.com/andycungkrinx91/konoha)**, an open-source Agentic AI Orchestrator serving software engineering, QA, infrastructure, security, and managerial workflows. Experienced in AI infrastructure including LLM inference deployment (`vLLM`, `Ollama`, `Llama.cpp`), vector database management (`Qdrant`, `PGVector`, `FAISS`), and API layer design. Committed to zero-downtime deployments, security compliance, and automation.
 
 ---
 
-### Featured Projects
+### `02 // EXPERIENCE` — `$ git log --career`
+
+```text
+* CloudOps Engineer @ ICube (Aug 2025 - Present)
+  ├─ Multi-cloud ops across Huawei Cloud, Linode & Eranyacloud (99.9% uptime SLO)
+  ├─ Self-healing & autonomous infra scripts (-40% manual ops, -80% repetitive tasks)
+  └─ Core infra integration with dedicated AI servers for LLM inference workloads
+
+* CloudOps Engineer @ ICube By Sirclo (Nov 2019 - Jul 2025)
+  ├─ Production infra across GCP, AWS, Huawei Cloud, Linode & DigitalOcean
+  ├─ Kubernetes, Terraform, Helm, Jenkins, Buildkite CI/CD & container hardening
+  └─ Primary L2 escalation point (10+ weekly incidents resolved via structured RCA)
+
+* Infrastructure & Security Consultant @ Freelance (2017 - Present)
+  └─ Network security, API servers (IPsec VPN to Bank BJB / Sambara), cloud infra
+
+* Earlier Roles (2017 - 2019)
+  ├─ Network & Server Engineer @ PT Media Belajar Indonesia (CBT & multi-branch network)
+  ├─ Network Security Analyst @ PT Aino Indonesia (MRT Jakarta, TransJakarta, TransJogja)
+  └─ Network Security & Server Engineer @ PT Sydeco (SBC firewall, automated backups)
+```
+
+---
+
+### `03 // SKILLS` — `$ ls ~/skills -R`
+
+| Directory | Stack |
+| :--- | :--- |
+| `./cloud_infra` | `GCP` · `AWS` · `Huawei Cloud` · `Alibaba Cloud` · `Linode` · `DigitalOcean` · `Eranyacloud` · `On-Premise` |
+| `./containers` | `Kubernetes` · `Docker` · `Docker Compose` · `LXC/LXD` |
+| `./cicd_iac` | `Terraform` · `Helm` · `Ansible` · `Packer` · `Jenkins` · `Buildkite` · `Git` · `YAML` |
+| `./observability` | `Prometheus` · `Grafana` · `Loki` · `Alertmanager` · `Datadog` · `New Relic` · `SonarQube` |
+| `./ai_infra` | `Agentic AI Orchestrator` · `vLLM` · `Ollama` · `Llama.cpp` · `Qdrant` · `PGVector` · `FAISS` · `N8N` |
+| `./devsecops` | `Cloudflare WAF` · `ModSecurity` · `Fail2Ban` · `pfSense` · `OpenVPN` · `WireGuard` · `OWASP ZAP` |
+| `./code_frameworks` | `Go` · `Python` · `Bash` · `JavaScript` · `PHP` · `FastAPI` · `Next.js` · `Laravel` |
+| `./cdn_proxy` | `Cloudflare` · `CloudFront` · `Nginx` · `HAProxy` · `Traefik` · `Varnish` |
+
+---
+
+### `04 // PROJECTS` — `$ ls ~/projects -R`
+
+#### Personal & Open-Source (`~/personal-projects`)
 
 | Project | Stack | Focus | Link |
 | :--- | :--- | :--- | :--- |
-| **konoha** | JavaScript | Multi-agent orchestration & developer workflow | [Repo](https://github.com/andycungkrinx91/konoha) |
-| **konoha-bridge** | JavaScript | Bridge & integration layer for Konoha | [Repo](https://github.com/andycungkrinx91/konoha-bridge) |
-| **hyperforge-core-01** | Go | Single-threaded Linux `epoll` GitHub-compatible Git forge | [Repo](https://github.com/andycungkrinx91/hyperforge-core-01) |
-| **go-telegram-voip** | Go | Telegram VoIP for infrastructure integration | [Repo](https://github.com/andycungkrinx91/go-telegram-voip) |
-| **AI-CV-Optimizer** | Svelte | AI-powered CV optimization web app | [Repo](https://github.com/andycungkrinx91/AI-CV-Optimizer) |
+| **~/Konoha** | `MCP` · `AI Agents` · `JS` | Agentic AI Orchestrator for Antigravity, Claude Code, Codex, Cursor, OpenCode, Pi & OMP | [Repo](https://github.com/andycungkrinx91/konoha) |
+| **~/PHP-Patch-Collection** | `PHP` · `C` · `CVE` · `Linux` | Source-level security mitigations & SAPI hardening for legacy PHP 5.5–8.1 EOL | [Repo](https://github.com/andycungkrinx91/php-patch-collection) |
+| **~/hyperforge-core-01** | `Go` · `epoll` | Single-threaded Linux `epoll` static Go GitHub-compatible Git forge | [Repo](https://github.com/andycungkrinx91/hyperforge-core-01) |
+| **~/go-telegram-voip** | `Go` | Telegram VoIP for infrastructure integration | [Repo](https://github.com/andycungkrinx91/go-telegram-voip) |
+| **~/AI-CV-Optimizer** | `Svelte` · `AI` | AI-powered CV optimization web application | [Repo](https://github.com/andycungkrinx91/AI-CV-Optimizer) |
+
+> Plus **K6 AI Powered** (k6 + AI performance analytics), **Smart RT** (Next.js + FastAPI), and **Terraform DigitalOcean Laravel** — see full list at **[portofolio.andy91.com](https://portofolio.andy91.com/)**.
+
+#### Enterprise Production Experience (`~/project-experience` · 39+ platforms)
+
+Managed and deployed multi-cloud e-commerce & enterprise platforms across **Huawei Cloud**, **AWS**, **GCP**, **Kubernetes**, **Magento**, **Next.js**, **ReactJS**, **GraphQL**, and **Cloudflare**, including:
+`Modena Indonesia` · `Belanjaku` · `Urbanicon` · `Fossil` · `ASICS` · `OPPO Indonesia` · `Datascrip` · `Bio Farma` · `Mitra10` · `Kartika Sari` · `Forcast` · `Gemperles`
 
 ---
 
-### Tech & Domains
+### `05 // CERTIFICATIONS` — `$ cat certs.log`
 
-<div align="center">
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell-121011?style=flat-square&logo=gnu-bash&logoColor=white)
-![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-
-</div>
+```text
+[2025] DevOps MasterClass: Terraform, Kubernetes, Ansible, Docker  — Udemy
+[2025] Kubernetes with HELM: Kubernetes for Absolute Beginners       — Udemy
+[2025] Ultimate DevOps to MLOps Bootcamp: Build ML CI/CD Pipelines   — Udemy
+[2025] AI Bible: From Beginner to Builder in 100 Projects            — Udemy
+[2025] AI Agents Bootcamp: Cost-Free LLMs to Production Systems      — Udemy
+```
 
 ---
 
-### GitHub Overview
+### `06 // GITHUB TELEMETRY` — `$ ping andy`
 
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=andycungkrinx91&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" alt="GitHub Stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andycungkrinx91&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
+
+<br/>
+
+`> session active · engineered with konoha`
 
 </div>
