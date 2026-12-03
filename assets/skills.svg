@@ -1,0 +1,50 @@
+<svg width="900" height="320" viewBox="0 0 900 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.4"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="898" height="318" rx="14" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="2" y="2" width="896" height="316" rx="13" fill="url(#grid)"/>
+  <path d="M2 15C2 7.8203 7.8203 2 15 2H885C892.18 2 898 7.8203 898 15V38H2V15Z" fill="#0F172A"/>
+  <line x1="2" y1="38" x2="898" y2="38" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="24" cy="20" r="5.5" fill="#EF4444"/>
+  <circle cx="44" cy="20" r="5.5" fill="#F59E0B"/>
+  <circle cx="64" cy="20" r="5.5" fill="#22C55E"/>
+  <text x="450" y="24" text-anchor="middle" fill="#94A3B8" font-size="12" class="mono">03 // SKILLS — ls ~/skills -R</text>
+
+  <text x="28" y="68" fill="#22C55E" font-size="13.5" font-weight="700" class="mono">andy@infra</text>
+  <text x="110" y="68" fill="#64748B" font-size="13.5" class="mono">:~$</text>
+  <text x="142" y="68" fill="#E2E8F0" font-size="13.5" class="mono">ls ~/skills -R</text>
+
+  <text x="28" y="102" fill="#38BDF8" font-size="12.5" font-weight="700" class="mono">./cloud_infra</text>
+  <text x="200" y="102" fill="#E2E8F0" font-size="12.5" class="mono">GCP · AWS · Huawei Cloud · Alibaba · Linode · DigitalOcean · Eranyacloud</text>
+
+  <text x="28" y="130" fill="#38BDF8" font-size="12.5" font-weight="700" class="mono">./containers</text>
+  <text x="200" y="130" fill="#E2E8F0" font-size="12.5" class="mono">Kubernetes · Docker · Docker Compose · LXC / LXD</text>
+
+  <text x="28" y="158" fill="#38BDF8" font-size="12.5" font-weight="700" class="mono">./cicd_iac</text>
+  <text x="200" y="158" fill="#E2E8F0" font-size="12.5" class="mono">Terraform · Helm · Ansible · Packer · Jenkins · Buildkite · Git · YAML</text>
+
+  <text x="28" y="186" fill="#38BDF8" font-size="12.5" font-weight="700" class="mono">./observability</text>
+  <text x="200" y="186" fill="#E2E8F0" font-size="12.5" class="mono">Prometheus · Grafana · Loki · Alertmanager · Datadog · New Relic · SonarQube</text>
+
+  <text x="28" y="214" fill="#38BDF8" font-size="12.5" font-weight="700" class="mono">./ai_infra</text>
+  <text x="200" y="214" fill="#E2E8F0" font-size="12.5" class="mono">Agentic AI · vLLM · Ollama · Llama.cpp · Qdrant · PGVector · FAISS · N8N</text>
+
+  <text x="28" y="242" fill="#38BDF8" font-size="12.5" font-weight="700" class="mono">./devsecops</text>
+  <text x="200" y="242" fill="#E2E8F0" font-size="12.5" class="mono">Cloudflare WAF · ModSecurity · Fail2Ban · pfSense · OpenVPN · WireGuard</text>
+
+  <text x="28" y="270" fill="#38BDF8" font-size="12.5" font-weight="700" class="mono">./code_stack</text>
+  <text x="200" y="270" fill="#E2E8F0" font-size="12.5" class="mono">Go · Python · Bash · JavaScript · PHP · FastAPI · Next.js · Laravel</text>
+
+  <text x="28" y="298" fill="#38BDF8" font-size="12.5" font-weight="700" class="mono">./cdn_proxy</text>
+  <text x="200" y="298" fill="#E2E8F0" font-size="12.5" class="mono">Cloudflare · CloudFront · Nginx · HAProxy · Traefik · Varnish</text>
+</svg>
