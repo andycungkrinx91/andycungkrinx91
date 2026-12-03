@@ -2,7 +2,7 @@
 
 # Andy Setiyawan (`andycungkrinx91`)
 
-**CloudOps Engineer · DevOps Engineer · SRE · Sysadmin · Network Engineer · Security Analyst**
+**CloudOps Engineer · DevOps Engineer · SRE · Sysadmin · Network Engineer · Security Analyst · Agentic AI Builder**
 
 📍 Bandung, West Java, Indonesia · 🟢 Open to opportunities
 
@@ -17,10 +17,11 @@
 
 ### About
 
-I build reliable infrastructure, automation tooling, and developer systems. My work spans cloud operations, site reliability, network engineering, security analysis, and high-performance backend utilities in **Go**, **JavaScript**, **Python**, and **Shell**.
+I build reliable infrastructure, automation tooling, and **Agentic AI** systems. My work spans cloud operations, site reliability, network engineering, security analysis, and high-performance backend utilities in **Go**, **JavaScript**, **Python**, and **Shell**.
 
-- 🛠️ Currently maintaining **[konoha](https://github.com/andycungkrinx91/konoha)** — multi-agent orchestration & developer tooling
-- ⚙️ Interested in **CloudOps**, **SRE**, **Linux internals**, **Git/network infrastructure**, and **AI-assisted engineering**
+- 🤖 Currently focused on **building Agentic AI** workflows & multi-agent systems
+- 🛠️ Maintaining **[konoha](https://github.com/andycungkrinx91/konoha)** — multi-agent orchestration & developer tooling
+- ⚙️ Interested in **CloudOps**, **SRE**, **Linux internals**, **Git/network infrastructure**, and **Agentic AI**
 - 🌐 Website: [portfolio-andy-setiyawan.vercel.app](https://portfolio-andy-setiyawan.vercel.app/)
 
 ---
